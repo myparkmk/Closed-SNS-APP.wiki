@@ -15,7 +15,7 @@
 
      다. 오픈소스SW 활용
 
-**4. 과제의 향후 계획**
+**[3. 과제의 향후 계획](https://github.com/myparkmk/Closed-SNS-APP/wiki/%EA%B3%BC%EC%A0%9C%EC%9D%98-%ED%96%A5%ED%9B%84-%EA%B3%84%ED%9A%8D)**
 
      가. 활용 방안
 
